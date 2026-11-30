@@ -23,10 +23,6 @@
     "title": "Australian retail giant Coles investigates cybersecurity incident",
     "ts": 1794829819.7148464
   },
-  "91176a664e75faf4": {
-    "title": "Coles Group investigating a cyber incident",
-    "ts": 1794783720.0143456
-  },
   "ad081754bcfc231f": {
     "title": "US was warned of telecom security risks years before Salt Typhoon",
     "ts": 1795126818.1050406
@@ -34,9 +30,5 @@
   "ed4bf2cdef2356d5": {
     "title": "JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack",
     "ts": 1795145873.4392521
-  },
-  "fa2a9b83cad4b99f": {
-    "title": "Kernel-crashing NoisyTCP bug sat in Linux for 11 years",
-    "ts": 1794797677.2304294
   }
 }
