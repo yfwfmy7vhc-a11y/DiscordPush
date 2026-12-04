@@ -1,8 +1,4 @@
 {
-  "1d842aa5e55e01a1": {
-    "title": "Australia's Bell Financial says some client data likely accessed",
-    "ts": 1795145873.3404949
-  },
   "270129959b02c929": {
     "title": "Have I Been Pwned pwned by exploited Azure flaw? Probably not, founder says",
     "ts": 1795989168.9434478
@@ -18,13 +14,5 @@
   "64e38cb441d27534": {
     "title": "Hackers breach US Air Force's flagship computing platform",
     "ts": 1795989168.8812134
-  },
-  "ad081754bcfc231f": {
-    "title": "US was warned of telecom security risks years before Salt Typhoon",
-    "ts": 1795126818.1050406
-  },
-  "ed4bf2cdef2356d5": {
-    "title": "JPMorgan, Visa, Mastercard say third-party vendors targeted in cyberattack",
-    "ts": 1795145873.4392521
   }
 }
