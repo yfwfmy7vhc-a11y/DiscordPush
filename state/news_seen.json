@@ -3,10 +3,6 @@
     "title": "NSW, ACT Police 'take online reporting services offline'",
     "ts": 1797451169.0971637
   },
-  "1fc6f59b9180aab1": {
-    "title": "Microsoft fixes 'by design' Entra Connect SyncJacking flaw from 2022",
-    "ts": 1796784578.3459132
-  },
   "72e86edaaf359955": {
     "title": "Canadian researchers find Israeli-made hacking tool capable of spying on&#160;WeChat users",
     "ts": 1797540071.195934
@@ -18,6 +14,10 @@
   "96728e002dc4fb73": {
     "title": "Microsoft rushes out second IIS fix for another exploited bug",
     "ts": 1796948845.0961664
+  },
+  "bb33b2c4ab4a562a": {
+    "title": "Apple says iOS security flaw exploited",
+    "ts": 1798010951.0183084
   },
   "d457d4f47937b0f7": {
     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
